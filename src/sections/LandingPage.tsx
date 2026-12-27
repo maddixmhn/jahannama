@@ -248,7 +248,7 @@ export default function LandingPage({ locale, onLocaleChange, isDark, onToggleDa
           <div className="h-20 flex items-center justify-between">
             <div className="flex items-center gap-2">
               <a href="#home" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
-                <span className="h-10 w-10 rounded-xl bg-gradient-to-br from-primary to-primary-dark text-white grid place-content-center font-bold">P</span>
+                <img src="/images/soudaye-parvaz-mark.svg" alt="" className="h-10 w-10" />
                 <span className="font-display font-bold text-xl">{t.brand}</span>
               </a>
               <Button type="button" variant="ghost" size="icon" onClick={onToggleDark} className="rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label={isDark ? t.light : t.dark}>
