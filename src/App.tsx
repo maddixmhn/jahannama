@@ -5,7 +5,6 @@ import { AuthProvider } from '@/context/AuthContext';
 import AuthModal from '@/components/AuthModal';
 import Dashboard from '@/components/Dashboard';
 import LandingPage from '@/sections/LandingPage';
-import ParallaxBackground from '@/components/ParallaxBackground';
 import DrDadbinChat from '@/components/DrDadbinChat';
 import './App.css';
 
@@ -13,14 +12,14 @@ export type Locale = 'fa' | 'en';
 
 function App() {
   const [locale, setLocale] = useState<Locale>(() => {
-    const saved = localStorage.getItem('pyar-locale');
+    const saved = localStorage.getItem('soudaye-locale');
     return saved === 'en' ? 'en' : 'fa';
   });
   const [isDark, setIsDark] = useState<boolean>(() => {
-    const saved = localStorage.getItem('pyar-theme');
+    const saved = localStorage.getItem('soudaye-theme');
     if (saved === 'dark') return true;
     if (saved === 'light') return false;
-    return window.matchMedia('(prefers-color-scheme: dark)').matches;
+    return false;
   });
   const [isAuthModalOpen, setIsAuthModalOpen] = useState(false);
   const [isDashboardOpen, setIsDashboardOpen] = useState(false);
@@ -39,21 +38,18 @@ function App() {
   useEffect(() => {
     document.documentElement.lang = locale;
     document.documentElement.dir = locale === 'fa' ? 'rtl' : 'ltr';
-    localStorage.setItem('pyar-locale', locale);
+    localStorage.setItem('soudaye-locale', locale);
   }, [locale]);
 
   useEffect(() => {
     document.documentElement.classList.toggle('dark', isDark);
-    localStorage.setItem('pyar-theme', isDark ? 'dark' : 'light');
+    localStorage.setItem('soudaye-theme', isDark ? 'dark' : 'light');
   }, [isDark]);
 
   return (
     <HelmetProvider>
       <AuthProvider>
         <div className="min-h-screen bg-background text-foreground transition-colors relative">
-          {/* Fixed Parallax Background */}
-          <ParallaxBackground isDark={isDark} />
-          
           {/* Main Content */}
           <div className="relative z-10">
             <LandingPage
@@ -77,13 +73,13 @@ function App() {
             <Dashboard onClose={closeDashboard} onHomeClick={goHomeFromDashboard} />
           )}
 
-          {/* Dr. Dadbin AI Chat Widget */}
-          <DrDadbinChat
+          {/* The assistant needs a key; without one it can only fail, so it is not shown. */}
+          {import.meta.env.VITE_GEMINI_API_KEY && <DrDadbinChat
             locale={locale}
             isOpen={isChatOpen}
             onClose={() => setIsChatOpen(false)}
             onOpen={() => setIsChatOpen(true)}
-          />
+          />}
 
           {/* Toast Notifications */}
           <Toaster

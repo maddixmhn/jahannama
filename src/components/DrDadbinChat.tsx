@@ -27,20 +27,20 @@ const content = {
     title: 'دکتر دادبین',
     subtitle: 'مشاور هوشمند مهاجرت',
     placeholder: 'سوال خود را بپرسید...',
-    welcome: 'سلام! من دکتر دادبین هستم، مشاور تخصصی مهاجرت و پناهندگی. چطور میتوانم به شما کمک کنم؟',
+    welcome: 'سلام! من دستیار هوشمند سودای پرواز هستم و جای وکیل را نمی‌گیرم. چطور میتوانم به شما کمک کنم؟',
     typing: 'در حال نوشتن...',
   },
   en: {
     title: 'Dr. Dadbin',
     subtitle: 'AI Immigration Advisor',
     placeholder: 'Ask your question...',
-    welcome: "Hello! I'm Dr. Dadbin, your specialized immigration and asylum advisor. How can I assist you today?",
+    welcome: "Hello! I'm Dr. Dadbin, the Soudaye Parvaz AI assistant, not a lawyer. How can I assist you today?",
     typing: 'Typing...',
   },
 };
 
 // System prompt for Dr. Dadbin persona
-const SYSTEM_PROMPT = `You are Dr. Dadbin (دکتر دادبین), an expert international and Iranian immigration lawyer with 20+ years of experience. 
+const SYSTEM_PROMPT = `You are Dr. Dadbin (دکتر دادبین), an AI assistant that explains immigration routes. You are software, not a lawyer; say so when asked. 
 
 Your personality:
 - Warm, empathetic, and professional tone

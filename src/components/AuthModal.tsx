@@ -93,13 +93,12 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
             <div className="relative h-full text-white flex flex-col justify-between">
               <div>
                 <img src="/images/soudaye-parvaz-mark.svg" alt="" className="w-12 h-12 mb-6" />
-                <h3 className="text-3xl font-bold mb-2">Welcome to Soudaye Parvaz</h3>
-                <p className="text-white/85">Modern onboarding for migration services with faster support.</p>
+                <h3 className="text-3xl font-bold mb-2">Soudaye Parvaz test panel</h3>
+                <p className="text-white/85">See how a case, its documents and its appointments are followed.</p>
               </div>
               <div className="space-y-3 text-sm">
-                <p>Free consultation</p>
-                <p>24/7 assistance</p>
-                <p>Step-by-step progress tracking</p>
+                <p>Sample cases only</p>
+                <p>Nothing you enter is saved or sent</p>
               </div>
             </div>
           </div>
@@ -110,6 +109,8 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
                 {activeTab === 'login' ? 'Sign in' : 'Create account'}
               </DialogTitle>
             </DialogHeader>
+
+            <p dir="auto" className="mb-5 rounded-xl bg-amber-100 text-amber-950 px-4 py-3 text-sm leading-7">این پنل آزمایشی است. چیزی ذخیره یا فرستاده نمی‌شود؛ مشخصات و مدارک واقعی وارد نکنید.<br />Test panel: do not enter real details.</p>
 
             <Tabs value={activeTab} onValueChange={(v) => setActiveTab(v as 'login' | 'register')}>
               <TabsList className="grid w-full grid-cols-2 mb-6">
