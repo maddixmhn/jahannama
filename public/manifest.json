@@ -1,6 +1,6 @@
 {
-  "name": "Panahyar - پلتفرم مدیریت مسیر مهاجرت",
-  "short_name": "Panahyar",
+  "name": "موسسه مهاجرتی سودای پرواز",
+  "short_name": "سودای پرواز",
   "description": "Professional immigration and asylum consultation platform",
   "start_url": "/",
   "display": "standalone",
@@ -67,21 +67,21 @@
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "Panahyar Home Page - فارسی"
+      "label": "سودای پرواز Home Page - فارسی"
     },
     {
       "src": "/screenshots/home-en.png",
       "sizes": "1280x720",
       "type": "image/png",
       "form_factor": "wide",
-      "label": "Panahyar Home Page - English"
+      "label": "سودای پرواز Home Page - English"
     },
     {
       "src": "/screenshots/mobile-fa.png",
       "sizes": "750x1334",
       "type": "image/png",
       "form_factor": "narrow",
-      "label": "Panahyar Mobile - فارسی"
+      "label": "سودای پرواز Mobile - فارسی"
     }
   ],
   "shortcuts": [

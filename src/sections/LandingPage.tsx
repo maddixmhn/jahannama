@@ -40,7 +40,7 @@ interface LandingPageProps {
 
 const content = {
   fa: {
-    brand: 'Panahyar',
+    brand: 'سودای پرواز',
     nav: [
       { label: 'خانه', href: '#home' },
       { label: 'ماشین‌حساب', href: '#calculator' },
@@ -83,7 +83,7 @@ const content = {
     light: 'لایت',
   },
   en: {
-    brand: 'Panahyar',
+    brand: 'Soudaye Parvaz',
     nav: [
       { label: 'Home', href: '#home' },
       { label: 'Calculator', href: '#calculator' },
@@ -460,13 +460,13 @@ export default function LandingPage({ locale, onLocaleChange, isDark, onToggleDa
             <p className={`text-xs leading-relaxed ${locale === 'fa' ? 'text-right' : 'text-left'}`}>
               {locale === 'fa' ? (
                 <>
-                  این وب‌سایت با دامنه رسمی{' '}
-                  <span className="font-semibold text-primary">panahyar.online</span>، کاملاً تابع قوانین جمهوری اسلامی ایران بوده و هیچ‌گونه خدمات غیرقانونی ارائه نمی‌دهد. خدمات این سامانه صرفاً شامل مشاوره تخصصی، کیس‌اینجینیرینگ و راهنمایی‌های حقوقی با همکاری وکلای مهاجرتی مجرب برای اتباع و شهروندان غیرایرانی است. این سرویس تحت هیچ شرایطی اقدام به جعل یا ساخت کیس پناهندگی نمی‌کند.
+                  این وب‌سایت متعلق به{' '}
+                  <span className="font-semibold text-primary">موسسه مهاجرتی سودای پرواز</span>، کاملاً تابع قوانین جمهوری اسلامی ایران بوده و هیچ‌گونه خدمات غیرقانونی ارائه نمی‌دهد. خدمات این سامانه صرفاً شامل مشاوره تخصصی، کیس‌اینجینیرینگ و راهنمایی‌های حقوقی با همکاری وکلای مهاجرتی مجرب برای اتباع و شهروندان غیرایرانی است. این سرویس تحت هیچ شرایطی اقدام به جعل یا ساخت کیس پناهندگی نمی‌کند.
                 </>
               ) : (
                 <>
-                  This website with the official domain{' '}
-                  <span className="font-semibold text-primary">panahyar.online</span> fully complies with the laws of the Islamic Republic of Iran and does not provide any illegal services. The services of this platform are limited to specialized consultation, case engineering, and legal guidance in cooperation with experienced immigration lawyers for non-Iranian nationals and citizens. This service does not under any circumstances engage in falsification or fabrication of asylum cases.
+                  This website, operated by{' '}
+                  <span className="font-semibold text-primary">Soudaye Parvaz</span>, fully complies with the laws of the Islamic Republic of Iran and does not provide any illegal services. The services of this platform are limited to specialized consultation, case engineering, and legal guidance in cooperation with experienced immigration lawyers for non-Iranian nationals and citizens. This service does not under any circumstances engage in falsification or fabrication of asylum cases.
                 </>
               )}
             </p>
@@ -474,7 +474,7 @@ export default function LandingPage({ locale, onLocaleChange, isDark, onToggleDa
 
           <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div>
-              <p className="font-display font-bold text-slate-900 dark:text-white">Panahyar</p>
+              <p className="font-display font-bold text-slate-900 dark:text-white">{locale === 'fa' ? 'موسسه مهاجرتی سودای پرواز' : 'Soudaye Parvaz Immigration Institute'}</p>
               <p className="text-sm text-slate-600 dark:text-slate-400">{locale === 'fa' ? 'پلتفرم مدیریت مسیر مهاجرت' : 'Immigration journey management platform'}</p>
             </div>
             <a href="tel:+16692476782" className="text-sm text-primary hover:text-primary-dark transition-colors number-ltr">+16692476782</a>
