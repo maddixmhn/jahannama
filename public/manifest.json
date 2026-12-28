@@ -2,9 +2,6 @@
   "name": "WebStruct Dark — قالب ریسپانسیو دارک",
   "short_name": "WebStruct Dark",
   "description": "Open source React template with dark theme, RTL/LTR support, and GSAP animations",
-  "name": "موسسه مهاجرتی سودای پرواز",
-  "short_name": "سودای پرواز",
-  "description": "Professional immigration and asylum consultation platform",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#0a0f1e",
@@ -65,29 +62,6 @@
     }
   ],
   "screenshots": [],
-  "screenshots": [
-    {
-      "src": "/screenshots/home-fa.png",
-      "sizes": "1280x720",
-      "type": "image/png",
-      "form_factor": "wide",
-      "label": "سودای پرواز Home Page - فارسی"
-    },
-    {
-      "src": "/screenshots/home-en.png",
-      "sizes": "1280x720",
-      "type": "image/png",
-      "form_factor": "wide",
-      "label": "سودای پرواز Home Page - English"
-    },
-    {
-      "src": "/screenshots/mobile-fa.png",
-      "sizes": "750x1334",
-      "type": "image/png",
-      "form_factor": "narrow",
-      "label": "سودای پرواز Mobile - فارسی"
-    }
-  ],
   "shortcuts": [
     {
       "name": "مستندات",
