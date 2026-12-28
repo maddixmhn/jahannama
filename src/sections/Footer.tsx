@@ -1,5 +1,14 @@
 import { useState, type FormEvent } from 'react';
 import { Send, Github, Twitter, Linkedin, Mail } from 'lucide-react';
+import {
+  Send,
+  Facebook,
+  Twitter,
+  Instagram,
+  Linkedin,
+  MapPin,
+  Phone,
+} from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -27,6 +36,8 @@ const content = {
     success: 'با موفقیت ثبت شد',
     follow: 'ما را دنبال کنید',
     copyright: '© 2026 WebStruct Dark. تحت مجوز MIT.',
+    copyright: '© 2026 موسسه مهاجرتی سودای پرواز. تمام حقوق محفوظ است.',
+    address: 'تهران، خیابان ولیعصر',
   },
   en: {
     about: 'A modern, open-source, professional React template with dark theme.',
@@ -44,6 +55,8 @@ const content = {
     success: 'Subscribed successfully',
     follow: 'Follow us',
     copyright: '© 2026 WebStruct Dark. Licensed under MIT.',
+    copyright: '© 2026 Soudaye Parvaz. All rights reserved.',
+    address: 'Valiasr Street, Tehran',
   },
 };
 
@@ -100,6 +113,20 @@ export default function Footer({ locale }: FooterProps) {
                 <span className="font-display font-bold text-xl">WebStruct Dark</span>
               </div>
               <p className="text-gray-400 mb-6 leading-relaxed">{t.about}</p>
+                <img src="/images/soudaye-parvaz-mark.svg" alt="" className="w-10 h-10" />
+                <span className="font-display font-bold text-xl">Soudaye Parvaz</span>
+              </div>
+              <p className="text-gray-400 mb-6 leading-relaxed">{t.about}</p>
+              <div className="space-y-3">
+                <div className="flex items-center gap-3 text-gray-400">
+                  <MapPin className="w-5 h-5 text-primary" />
+                  <span>{t.address}</span>
+                </div>
+                <div className="flex items-center gap-3 text-gray-400">
+                  <Phone className="w-5 h-5 text-primary" />
+                  <span className="number-ltr">+16692476782</span>
+                </div>
+              </div>
             </div>
 
             <div className="lg:col-span-5 grid grid-cols-2 sm:grid-cols-4 gap-8">
