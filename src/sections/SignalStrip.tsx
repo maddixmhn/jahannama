@@ -6,25 +6,25 @@ interface SignalStripProps {
 
 const content = {
   fa: {
-    title: 'ویژگی‌های قالب',
+    title: 'نمای زنده مسیر مهاجرت',
     items: [
-      'طراحی ریسپانسیو',
-      'پشتیبانی از راست‌چین و چپ‌چین',
-      'تم دارک و لایت',
-      'انیمیشن‌های GSAP',
-      'کامپوننت‌های shadcn/ui',
-      'TypeScript',
+      'تحلیل پرونده در 48 ساعت',
+      'نقشه اقدام شخصی سازی شده',
+      'پیگیری مرحله ای پرونده',
+      'پشتیبانی انسانی 24/7',
+      'گزارش شفاف پیشرفت',
+      'راهنمای کامل مدارک',
     ],
   },
   en: {
-    title: 'Template Features',
+    title: 'Live Journey Signal',
     items: [
-      'Responsive Design',
-      'RTL & LTR Support',
-      'Dark & Light Theme',
-      'GSAP Animations',
-      'shadcn/ui Components',
-      'TypeScript',
+      '48-hour case review',
+      'Personalized action roadmap',
+      'Milestone-based follow-up',
+      'Human support 24/7',
+      'Transparent progress reports',
+      'Complete document guidance',
     ],
   },
 };
