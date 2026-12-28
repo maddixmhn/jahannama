@@ -94,6 +94,8 @@ export default function AuthModal({ isOpen, onClose }: AuthModalProps) {
               <div>
                 <div className="w-12 h-12 rounded-xl bg-white/20 flex items-center justify-center mb-6 font-bold">P</div>
                 <h3 className="text-3xl font-bold mb-2">Welcome to WebStruct Dark</h3>
+                <img src="/images/soudaye-parvaz-mark.svg" alt="" className="w-12 h-12 mb-6" />
+                <h3 className="text-3xl font-bold mb-2">Welcome to Soudaye Parvaz</h3>
                 <p className="text-white/85">Modern onboarding for migration services with faster support.</p>
               </div>
               <div className="space-y-3 text-sm">

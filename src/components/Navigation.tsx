@@ -23,6 +23,7 @@ interface NavigationProps {
 const content = {
   fa: {
     brand: 'WebStruct Dark',
+    brand: 'سودای پرواز',
     links: [
       { href: '#home', label: 'خانه' },
       { href: '#services', label: 'خدمات' },
@@ -40,6 +41,7 @@ const content = {
   },
   en: {
     brand: 'WebStruct Dark',
+    brand: 'Soudaye Parvaz',
     links: [
       { href: '#home', label: 'Home' },
       { href: '#services', label: 'Services' },
@@ -109,6 +111,7 @@ export default function Navigation({
             <div className="w-10 h-10 bg-gradient-to-br from-primary to-primary-dark rounded-xl flex items-center justify-center shadow-glow">
               <span className="text-white font-bold text-lg">W</span>
             </div>
+            <img src="/images/soudaye-parvaz-mark.svg" alt="" className="w-10 h-10" />
             <span className="font-display font-bold text-xl text-navy dark:text-white">{t.brand}</span>
             <span className={`hidden sm:inline-flex h-2.5 w-2.5 rounded-full ${isDark ? 'bg-secondary' : 'bg-primary/60'}`} />
           </a>
