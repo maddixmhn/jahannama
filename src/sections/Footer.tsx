@@ -7,8 +7,8 @@ import {
   Linkedin,
   MapPin,
   Phone,
-  Mail,
 } from 'lucide-react';
+import { Send, Github, Twitter, Linkedin, Mail } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -35,8 +35,9 @@ const content = {
     emailPlaceholder: 'ایمیل خود را وارد کنید',
     success: 'با موفقیت ثبت شد',
     follow: 'ما را دنبال کنید',
-    copyright: '© 2026 Panahyar. تمام حقوق محفوظ است.',
+    copyright: '© 2026 موسسه مهاجرتی سودای پرواز. تمام حقوق محفوظ است.',
     address: 'تهران، خیابان ولیعصر',
+    copyright: '© 2026 WebStruct Dark. تحت مجوز MIT.',
   },
   en: {
     about: 'Your trusted immigration partner with a practical and human-centered approach.',
@@ -53,8 +54,9 @@ const content = {
     emailPlaceholder: 'Enter your email',
     success: 'Subscribed successfully',
     follow: 'Follow us',
-    copyright: '© 2026 Panahyar. All rights reserved.',
+    copyright: '© 2026 Soudaye Parvaz. All rights reserved.',
     address: 'Valiasr Street, Tehran',
+    copyright: '© 2026 WebStruct Dark. Licensed under MIT.',
   },
 };
 
@@ -105,10 +107,8 @@ export default function Footer({ locale }: FooterProps) {
               }`}
             >
               <div className="flex items-center gap-3 mb-6">
-                <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center">
-                  <span className="font-bold text-lg">P</span>
-                </div>
-                <span className="font-display font-bold text-xl">Panahyar</span>
+                <img src="/images/soudaye-parvaz-mark.svg" alt="" className="w-10 h-10" />
+                <span className="font-display font-bold text-xl">Soudaye Parvaz</span>
               </div>
               <p className="text-gray-400 mb-6 leading-relaxed">{t.about}</p>
               <div className="space-y-3">
@@ -118,13 +118,15 @@ export default function Footer({ locale }: FooterProps) {
                 </div>
                 <div className="flex items-center gap-3 text-gray-400">
                   <Phone className="w-5 h-5 text-primary" />
-                  <span>+1 (555) 123-4567</span>
-                </div>
-                <div className="flex items-center gap-3 text-gray-400">
-                  <Mail className="w-5 h-5 text-primary" />
-                  <span>info@panahyar.com</span>
+                  <span className="number-ltr">+16692476782</span>
                 </div>
               </div>
+                <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center">
+                  <span className="font-bold text-lg">W</span>
+                </div>
+                <span className="font-display font-bold text-xl">WebStruct Dark</span>
+              </div>
+              <p className="text-gray-400 mb-6 leading-relaxed">{t.about}</p>
             </div>
 
             <div className="lg:col-span-5 grid grid-cols-2 sm:grid-cols-4 gap-8">

@@ -22,7 +22,8 @@ interface NavigationProps {
 
 const content = {
   fa: {
-    brand: 'Panahyar',
+    brand: 'سودای پرواز',
+    brand: 'WebStruct Dark',
     links: [
       { href: '#home', label: 'خانه' },
       { href: '#services', label: 'خدمات' },
@@ -39,7 +40,8 @@ const content = {
     switchLabel: 'EN',
   },
   en: {
-    brand: 'Panahyar',
+    brand: 'Soudaye Parvaz',
+    brand: 'WebStruct Dark',
     links: [
       { href: '#home', label: 'Home' },
       { href: '#services', label: 'Services' },
@@ -106,8 +108,9 @@ export default function Navigation({
               isScrolled ? 'scale-95' : 'scale-100'
             }`}
           >
+            <img src="/images/soudaye-parvaz-mark.svg" alt="" className="w-10 h-10" />
             <div className="w-10 h-10 bg-gradient-to-br from-primary to-primary-dark rounded-xl flex items-center justify-center shadow-glow">
-              <span className="text-white font-bold text-lg">P</span>
+              <span className="text-white font-bold text-lg">W</span>
             </div>
             <span className="font-display font-bold text-xl text-navy dark:text-white">{t.brand}</span>
             <span className={`hidden sm:inline-flex h-2.5 w-2.5 rounded-full ${isDark ? 'bg-secondary' : 'bg-primary/60'}`} />
