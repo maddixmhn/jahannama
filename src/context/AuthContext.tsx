@@ -20,6 +20,8 @@ const SEEDED_ACCOUNTS: MockAccount[] = [
   {
     user: {
       id: 'admin-seed-1',
+      name: 'Admin WebStruct',
+      email: 'admin@webstruct.dev',
       name: 'Admin Soudaye Parvaz',
       email: 'admin.panel@soudayeparvaz.test',
       role: 'admin',
@@ -31,6 +33,7 @@ const SEEDED_ACCOUNTS: MockAccount[] = [
     user: {
       id: 'user-seed-1',
       name: 'Test User',
+      email: 'user@webstruct.dev',
       email: 'user.panel@soudayeparvaz.test',
       role: 'user',
       createdAt: new Date('2026-01-01'),
