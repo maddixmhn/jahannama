@@ -20,6 +20,9 @@ const content = {
         name: 'سارا محمدی',
         role: 'توسعه‌دهنده فرانت‌اند',
         quote: 'قالب بسیار حرفه‌ای و کاملاً ریسپانسیو. نصب و شخصی‌سازی خیلی آسان بود.',
+        role: 'متقاضی پناهندگی',
+        image: '/images/testimonial-1.jpg',
+        quote: 'تیم سودای پرواز در تمام مسیر کنار من بود و نتیجه ای عالی گرفتم.',
         rating: 5,
       },
       {
@@ -48,6 +51,9 @@ const content = {
         name: 'Sara Mohammadi',
         role: 'Frontend Developer',
         quote: 'Very professional and responsive template. Easy to install and customize.',
+        role: 'Asylum applicant',
+        image: '/images/testimonial-1.jpg',
+        quote: 'Soudaye Parvaz stayed with me through every step and delivered a great outcome.',
         rating: 5,
       },
       {
