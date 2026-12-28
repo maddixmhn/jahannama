@@ -22,6 +22,7 @@ interface NavigationProps {
 
 const content = {
   fa: {
+    brand: 'سودای پرواز',
     brand: 'WebStruct Dark',
     links: [
       { href: '#home', label: 'خانه' },
@@ -33,12 +34,13 @@ const content = {
     dashboard: 'پنل کاربری',
     logout: 'خروج',
     login: 'ورود',
-    cta: 'شروع کنید',
+    cta: 'مشاوره رایگان',
     mobileAuth: 'ورود / ثبت نام',
     switchAria: 'تغییر زبان',
     switchLabel: 'EN',
   },
   en: {
+    brand: 'Soudaye Parvaz',
     brand: 'WebStruct Dark',
     links: [
       { href: '#home', label: 'Home' },
@@ -50,7 +52,7 @@ const content = {
     dashboard: 'Dashboard',
     logout: 'Logout',
     login: 'Sign in',
-    cta: 'Get Started',
+    cta: 'Free Consultation',
     mobileAuth: 'Login / Register',
     switchAria: 'Switch language',
     switchLabel: 'FA',
@@ -106,6 +108,7 @@ export default function Navigation({
               isScrolled ? 'scale-95' : 'scale-100'
             }`}
           >
+            <img src="/images/soudaye-parvaz-mark.svg" alt="" className="w-10 h-10" />
             <div className="w-10 h-10 bg-gradient-to-br from-primary to-primary-dark rounded-xl flex items-center justify-center shadow-glow">
               <span className="text-white font-bold text-lg">W</span>
             </div>
