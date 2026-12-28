@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { HelmetProvider } from 'react-helmet-async';
 import { Toaster } from 'sonner';
 import { AuthProvider } from '@/context/AuthContext';
@@ -48,6 +49,29 @@ function App() {
   }, [isDark]);
 
   return (
+    <AuthProvider>
+      <div className="min-h-screen bg-background text-foreground transition-colors">
+        <LandingPage
+          locale={locale}
+          onLocaleChange={setLocale}
+          isDark={isDark}
+          onToggleDark={() => setIsDark((prev) => !prev)}
+          onAuthClick={openAuthModal}
+          onDashboardClick={openDashboard}
+        />
+
+        <AuthModal 
+          isOpen={isAuthModalOpen} 
+          onClose={closeAuthModal} 
+        />
+
+        {isDashboardOpen && (
+          <Dashboard onClose={closeDashboard} />
+        )}
+        
+        <SpeedInsights />
+      </div>
+    </AuthProvider>
     <HelmetProvider>
       <AuthProvider>
         <div className="min-h-screen bg-background text-foreground transition-colors relative">
