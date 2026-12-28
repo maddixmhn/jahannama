@@ -1,0 +1,24 @@
+# Clean install, build and tests of every npm project here. Bot updates are merged only after this passes.
+name: check
+on:
+  pull_request:
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: "check-${{ github.ref }}", cancel-in-progress: true }
+jobs:
+  npm:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Install, build and test
+        env: { NEXT_TELEMETRY_DISABLED: "1" }
+        run: |
+          for d in .; do
+            echo "::group::$d"; cd "$GITHUB_WORKSPACE/$d"; npm ci --no-audit --no-fund
+            npm run build --if-present
+            if node -e 'const t=(require("./package.json").scripts||{}).test||"";process.exit(t&&!/no test specified|watch/.test(t)?0:1)'; then npm test; fi
+            echo "::endgroup::"
+          done
