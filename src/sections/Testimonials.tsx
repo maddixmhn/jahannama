@@ -21,6 +21,8 @@ const content = {
         role: 'متقاضی پناهندگی',
         image: '/images/testimonial-1.jpg',
         quote: 'تیم سودای پرواز در تمام مسیر کنار من بود و نتیجه ای عالی گرفتم.',
+        role: 'توسعه‌دهنده فرانت‌اند',
+        quote: 'قالب بسیار حرفه‌ای و کاملاً ریسپانسیو. نصب و شخصی‌سازی خیلی آسان بود.',
         rating: 5,
       },
       {
@@ -60,6 +62,8 @@ const content = {
         role: 'Asylum applicant',
         image: '/images/testimonial-1.jpg',
         quote: 'Soudaye Parvaz stayed with me through every step and delivered a great outcome.',
+        role: 'Frontend Developer',
+        quote: 'Very professional and responsive template. Easy to install and customize.',
         rating: 5,
       },
       {

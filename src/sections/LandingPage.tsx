@@ -24,8 +24,6 @@ import {
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { fetchRssNews, rssSources, type RssNewsItem } from '@/lib/rss';
-import MigrationCalculator from '@/components/MigrationCalculator';
-import CountryExplorer from '@/components/CountryExplorer';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -48,6 +46,12 @@ const content = {
       { label: 'خدمات', href: '#features' },
       { label: 'فرایند', href: '#process' },
       { label: 'اخبار', href: '#rss' },
+    brand: 'وب‌ساخت دارک',
+    nav: [
+      { label: 'خانه', href: '#home' },
+      { label: 'ویژگی‌ها', href: '#features' },
+      { label: 'راهنما', href: '#process' },
+      { label: 'مستندات', href: '#insights' },
       { label: 'تماس', href: '#contact' },
     ],
     heroLabel: 'راهبری هوشمند پرونده مهاجرت',
@@ -91,6 +95,12 @@ const content = {
       { label: 'Services', href: '#features' },
       { label: 'Process', href: '#process' },
       { label: 'RSS News', href: '#rss' },
+    brand: 'WebStruct Dark',
+    nav: [
+      { label: 'Home', href: '#home' },
+      { label: 'Features', href: '#features' },
+      { label: 'Guide', href: '#process' },
+      { label: 'Docs', href: '#insights' },
       { label: 'Contact', href: '#contact' },
     ],
     heroLabel: 'Smart Immigration Case Navigation',
@@ -249,6 +259,7 @@ export default function LandingPage({ locale, onLocaleChange, isDark, onToggleDa
             <div className="flex items-center gap-2">
               <a href="#home" onClick={() => setIsMobileMenuOpen(false)} className="flex items-center gap-3">
                 <img src="/images/soudaye-parvaz-mark.svg" alt="" className="h-10 w-10" />
+                <span className="h-10 w-10 rounded-xl bg-gradient-to-br from-primary to-primary-dark text-white grid place-content-center font-bold">W</span>
                 <span className="font-display font-bold text-xl">{t.brand}</span>
               </a>
               <Button type="button" variant="ghost" size="icon" onClick={onToggleDark} className="rounded-xl text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800" aria-label={isDark ? t.light : t.dark}>
@@ -366,8 +377,6 @@ export default function LandingPage({ locale, onLocaleChange, isDark, onToggleDa
           </div>
         </section>
 
-        <MigrationCalculator locale={locale} />
-
         <section id="process" ref={addSection} className="py-24 bg-slate-950 text-white relative overflow-hidden">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_left,#0d737744,transparent_40%),radial-gradient(circle_at_bottom_right,#f4a26133,transparent_40%)]" />
           <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -384,8 +393,6 @@ export default function LandingPage({ locale, onLocaleChange, isDark, onToggleDa
             </div>
           </div>
         </section>
-
-        <CountryExplorer locale={locale} />
 
         <section id="insights" ref={addSection} className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
           <div className="rounded-[2rem] border border-primary/20 bg-white dark:bg-slate-900 shadow-2xl px-8 py-14 lg:px-12 lg:py-16">
@@ -476,6 +483,10 @@ export default function LandingPage({ locale, onLocaleChange, isDark, onToggleDa
             <div>
               <p className="font-display font-bold text-slate-900 dark:text-white">{locale === 'fa' ? 'موسسه مهاجرتی سودای پرواز' : 'Soudaye Parvaz Immigration Institute'}</p>
               <p className="text-sm text-slate-600 dark:text-slate-400">{locale === 'fa' ? 'پلتفرم مدیریت مسیر مهاجرت' : 'Immigration journey management platform'}</p>
+          <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+            <div>
+              <p className="font-display font-bold text-slate-900 dark:text-white">WebStruct Dark</p>
+              <p className="text-sm text-slate-600 dark:text-slate-400">{locale === 'fa' ? 'قالب ریسپانسیو React - متن‌باز' : 'Open source React template'}</p>
             </div>
             <a href="tel:+16692476782" className="text-sm text-primary hover:text-primary-dark transition-colors number-ltr">+16692476782</a>
           </div>

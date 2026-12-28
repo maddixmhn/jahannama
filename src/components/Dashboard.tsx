@@ -136,6 +136,8 @@ export default function Dashboard({ onClose, onHomeClick }: DashboardProps) {
       customer: 'Test User',
       customerEmail: 'user.panel@soudayeparvaz.test',
       service: 'Asylum Filing',
+      customerEmail: 'user@webstruct.dev',
+      service: 'Web Development',
       notes: 'Need full package with legal review.',
       budget: 950,
       status: 'pending',
@@ -148,6 +150,7 @@ export default function Dashboard({ onClose, onHomeClick }: DashboardProps) {
       id: 'A-3001',
       customer: 'Test User',
       customerEmail: 'user.panel@soudayeparvaz.test',
+       customerEmail: 'user@webstruct.dev',
       slot: '2026-03-05 10:00',
       topic: 'Eligibility review',
       status: 'requested',
@@ -159,6 +162,7 @@ export default function Dashboard({ onClose, onHomeClick }: DashboardProps) {
       id: 'M-4001',
       fromName: 'Test User',
       fromEmail: 'user.panel@soudayeparvaz.test',
+      fromEmail: 'user@webstruct.dev',
       subject: 'Document checklist',
       message: 'Please confirm if translated bank statements are required.',
       createdAt: '2026-02-22',
@@ -630,6 +634,10 @@ export default function Dashboard({ onClose, onHomeClick }: DashboardProps) {
             <button type="button" onClick={onHomeClick} className="flex items-center gap-3 mb-8">
               <img src="/images/soudaye-parvaz-mark.svg" alt="" className="w-10 h-10" />
               <span className="font-display font-bold text-xl">{isAdmin ? 'Admin Panel' : 'Soudaye Parvaz'}</span>
+              <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center">
+                <span className="font-bold text-lg">P</span>
+              </div>
+              <span className="font-display font-bold text-xl">{isAdmin ? 'Admin Panel' : 'WebStruct Dark'}</span>
             </button>
 
             <nav className="space-y-1">
@@ -669,6 +677,7 @@ export default function Dashboard({ onClose, onHomeClick }: DashboardProps) {
                 </button>
                 <button type="button" onClick={onHomeClick} className="flex items-center gap-2 font-display font-bold text-lg dark:text-white">
                   {isAdmin ? 'Admin Panel' : 'Soudaye Parvaz'}
+                  {isAdmin ? 'Admin Panel' : 'WebStruct Dark'}
                 </button>
               </div>
 

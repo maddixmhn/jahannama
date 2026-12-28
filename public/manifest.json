@@ -2,6 +2,9 @@
   "name": "موسسه مهاجرتی سودای پرواز",
   "short_name": "سودای پرواز",
   "description": "Professional immigration and asylum consultation platform",
+  "name": "WebStruct Dark — قالب ریسپانسیو دارک",
+  "short_name": "WebStruct Dark",
+  "description": "Open source React template with dark theme, RTL/LTR support, and GSAP animations",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#FDFBF7",
@@ -84,6 +87,7 @@
       "label": "سودای پرواز Mobile - فارسی"
     }
   ],
+  "screenshots": [],
   "shortcuts": [
     {
       "name": "مشاوره رایگان",

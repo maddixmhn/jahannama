@@ -8,6 +8,7 @@ import {
   MapPin,
   Phone,
 } from 'lucide-react';
+import { Send, Github, Twitter, Linkedin, Mail } from 'lucide-react';
 import { useScrollReveal } from '@/hooks/useScrollReveal';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -36,6 +37,7 @@ const content = {
     follow: 'ما را دنبال کنید',
     copyright: '© 2026 موسسه مهاجرتی سودای پرواز. تمام حقوق محفوظ است.',
     address: 'تهران، خیابان ولیعصر',
+    copyright: '© 2026 WebStruct Dark. تحت مجوز MIT.',
   },
   en: {
     about: 'Your trusted immigration partner with a practical and human-centered approach.',
@@ -54,6 +56,7 @@ const content = {
     follow: 'Follow us',
     copyright: '© 2026 Soudaye Parvaz. All rights reserved.',
     address: 'Valiasr Street, Tehran',
+    copyright: '© 2026 WebStruct Dark. Licensed under MIT.',
   },
 };
 
@@ -118,6 +121,12 @@ export default function Footer({ locale }: FooterProps) {
                   <span className="number-ltr">+16692476782</span>
                 </div>
               </div>
+                <div className="w-10 h-10 bg-primary rounded-xl flex items-center justify-center">
+                  <span className="font-bold text-lg">W</span>
+                </div>
+                <span className="font-display font-bold text-xl">WebStruct Dark</span>
+              </div>
+              <p className="text-gray-400 mb-6 leading-relaxed">{t.about}</p>
             </div>
 
             <div className="lg:col-span-5 grid grid-cols-2 sm:grid-cols-4 gap-8">
