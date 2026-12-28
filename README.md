@@ -1,92 +1,44 @@
-# WebStruct Dark — وب‌ساخت دارک
+# WebStruct Dark
+## Live Demo
 
-**WebStruct Dark** is a modern, open-source React template with a dark theme. This bilingual (Persian/English) template is built with React 19, TypeScript, Tailwind CSS, and includes beautiful GSAP animations, RTL/LTR support, and shadcn/ui components.
+**https://soudaye-parvaz.vercel.app**
 
-## Live Demo — دموی زنده
+# React + TypeScript + Vite
 
-- **Dark Template**: https://maddixmhn-rhaegal.vercel.app
-- **Blue Template**: https://maddixmhn-viserion.vercel.app
+[فارسی](README.fa.md) · Demo: [dark](https://maddixmhn-rhaegal.vercel.app) · [blue](https://maddixmhn-viserion.vercel.app)
 
-**وب‌ساخت دارک** یک قالب React مدرن و متن‌باز با تم دارک است. این قالب دو زبانه (فارسی/انگلیسی) با React 19، TypeScript، Tailwind CSS ساخته شده و شامل انیمیشن‌های GSAP، پشتیبانی از راست‌چین و چپ‌چین و کامپوننت‌های shadcn/ui می‌باشد.
+A bilingual (Persian and English) website template with a dark theme, built with React 19, TypeScript, Tailwind CSS, GSAP and shadcn/ui.
 
----
+## What it has
 
-## Features — ویژگی‌ها
+- Persian and English, with right-to-left and left-to-right layouts
+- Dark and light mode
+- Scroll animations with GSAP
+- More than 40 shadcn/ui components in `src/components/ui`
+- An RSS news section
 
-- ⚛ **React 19** — Latest React with hooks and concurrent features
-- 🦾 **TypeScript** — Full type safety and developer experience
-- 🎨 **Tailwind CSS** — Utility-first styling with dark mode
-- 🌓 **Dark/Light Mode** — Toggle between dark and light themes
-- 🌐 **RTL/LTR Support** — Full bilingual Persian and English interface
-- 🎞 **GSAP Animations** — Smooth scroll-triggered animations
-- 🧩 **shadcn/ui** — Beautiful and accessible UI components
-- 📱 **Responsive** — Mobile-first responsive design
-- 📰 **RSS Feeds** — Built-in RSS news aggregator
-- 🔓 **Open Source** — Free under the MIT license
-
----
-
-## Quick Start — شروع سریع
+## Quick start
 
 ```bash
-# Clone the repository
-git clone <repo-url>
-cd jahannama
-
-# Install dependencies — نصب وابستگی‌ها
+git clone https://github.com/maddixmhn/jahannama && cd jahannama
 npm install --legacy-peer-deps
-
-# Start development server — اجرای سرور توسعه
-npm run dev
-
-# Build for production — ساخت نسخه نهایی
-npm run build
+npm run dev       # development server
+npm run build     # production build in dist/
 ```
 
----
+## Structure
 
-## Deploy on Vercel — استقرار در Vercel
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new)
-
-Simply connect your Git repository or use the Vercel CLI:
-
-```bash
-npm i -g vercel
-vercel
+```text
+src/components/   reusable parts, with shadcn/ui in ui/
+src/context/      React context providers
+src/hooks/        React hooks
+src/lib/          utilities and RSS
+src/sections/     page sections
+public/images/    images
 ```
 
-The `vercel.json` file is already configured for this project.
+Colours and fonts are in `tailwind.config.js`. To publish, import the repository in Vercel; `vercel.json` is ready.
 
----
+## Licence
 
-## Project Structure — ساختار پروژه
-
-```
-src/
-├── components/       # Reusable components — کامپوننت‌های قابل استفاده
-│   └── ui/           # shadcn/ui components
-├── context/          # React context providers
-├── hooks/            # Custom React hooks
-├── lib/              # Utility functions and RSS
-├── sections/         # Page sections — بخش‌های صفحه
-└── types/            # TypeScript types
-public/
-└── images/           # Static assets
-```
-
----
-
-## Customization — شخصی‌سازی
-
-Edit `tailwind.config.js` to customize colors, fonts, and theme. The primary and secondary colors are defined in `src/index.css` using CSS custom properties.
-
-برای تغییر رنگ‌ها، فونت‌ها و تم، فایل `tailwind.config.js` را ویرایش کنید.
-
----
-
-## License — مجوز
-
-MIT License — free for personal and commercial use.
-
-مجوز MIT — آزاد برای استفاده شخصی و تجاری.
+[MIT](LICENSE)
