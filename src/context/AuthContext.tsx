@@ -113,7 +113,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       createdAt: new Date(),
     };
 
-    MOCK_ACCOUNTS.push({ user: googleUser, password: `google-${Date.now()}-${Math.random()}` });
+    const randomBytes = crypto.getRandomValues(new Uint8Array(16));
+    const secureSuffix = Array.from(randomBytes, (b) => b.toString(16).padStart(2, '0')).join('');
+    MOCK_ACCOUNTS.push({ user: googleUser, password: `google-${Date.now()}-${secureSuffix}` });
     setState({
       user: googleUser,
       isAuthenticated: true,
