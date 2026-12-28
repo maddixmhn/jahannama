@@ -1,19 +1,16 @@
 {
-  "name": "WebStruct Dark — قالب ریسپانسیو دارک",
-  "short_name": "WebStruct Dark",
-  "description": "Open source React template with dark theme, RTL/LTR support, and GSAP animations",
   "name": "موسسه مهاجرتی سودای پرواز",
   "short_name": "سودای پرواز",
   "description": "Professional immigration and asylum consultation platform",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#0a0f1e",
-  "theme_color": "#0a0f1e",
+  "background_color": "#FDFBF7",
+  "theme_color": "#0D7377",
   "orientation": "portrait-primary",
   "scope": "/",
   "lang": "fa",
   "dir": "rtl",
-  "categories": ["developer", "productivity", "web"],
+  "categories": ["legal", "business", "productivity", "lifestyle"],
   "icons": [
     {
       "src": "/icons/icon-72x72.png",
@@ -64,7 +61,6 @@
       "purpose": "maskable any"
     }
   ],
-  "screenshots": [],
   "screenshots": [
     {
       "src": "/screenshots/home-fa.png",
@@ -90,14 +86,34 @@
   ],
   "shortcuts": [
     {
-      "name": "مستندات",
-      "short_name": "مستندات",
-      "description": "مشاهده مستندات قالب",
-      "url": "/",
-      "icons": []
+      "name": "مشاوره رایگان",
+      "short_name": "مشاوره",
+      "description": "شروع مشاوره رایگان مهاجرت",
+      "url": "/?action=consultation",
+      "icons": [
+        {
+          "src": "/icons/shortcut-consultation.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
+    },
+    {
+      "name": "پیگیری پرونده",
+      "short_name": "پرونده",
+      "description": "ورود به داشبورد کاربری",
+      "url": "/?action=dashboard",
+      "icons": [
+        {
+          "src": "/icons/shortcut-dashboard.png",
+          "sizes": "96x96",
+          "type": "image/png"
+        }
+      ]
     }
   ],
   "related_applications": [],
   "prefer_related_applications": false,
+  "iarc_rating_id": "",
   "handle_links": "preferred"
 }
